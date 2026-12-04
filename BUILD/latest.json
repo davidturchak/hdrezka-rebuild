@@ -2,7 +2,7 @@
   "versionCode": 147,
   "versionName": "0.3.5",
   "commit": "44504a9",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/hdrezka-rebuild/main/BUILD/hdrezka-ng-0.3.5.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/hdrezka-rebuild/dd2cec6b46a36bc9d094f8475ca6224b7195fa0f/BUILD/hdrezka-ng-0.3.5.apk",
   "sizeBytes": 3522499,
   "sha256": "932a08fd49f004a25a825b4bc7cbcb305baae6c2a3a61edb908368be92cbb237",
   "notes": "Озвучки, доступные только с премиум-аккаунтом, теперь отмечены золотой короной — в списке озвучек и рядом с названием выбранной озвучки.",
