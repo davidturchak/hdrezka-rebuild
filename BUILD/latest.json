@@ -2,7 +2,7 @@
   "versionCode": 151,
   "versionName": "0.3.6",
   "commit": "f79258b",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/hdrezka-rebuild/main/BUILD/hdrezka-ng-0.3.6.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/hdrezka-rebuild/82281b1e7539f5a97de02c527d5c889a4479fdbf/BUILD/hdrezka-ng-0.3.6.apk",
   "sizeBytes": 3489516,
   "sha256": "6c440088be001c59cc5e30d4ed0f4e09a4157b35e58888e780c5510aa46c8484",
   "notes": "Поиск снова слушается пульта после голосового ввода. Если голосовой ввод с кнопки микрофона на пульте не срабатывал, курсор потом сам выскакивал из строки поиска в меню, и казалось, что пульт не работает. Теперь курсор остаётся там, куда вы его поставили.",
