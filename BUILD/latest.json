@@ -2,7 +2,7 @@
   "versionCode": 160,
   "versionName": "0.3.8",
   "commit": "b1b990b",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/hdrezka-rebuild/main/BUILD/hdrezka-ng-0.3.8.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/hdrezka-rebuild/f4e13e99b3eb42d697aa46a4a79b6802ebf10352/BUILD/hdrezka-ng-0.3.8.apk",
   "sizeBytes": 3594288,
   "sha256": "7aa845dea3f913f4d844c26cff477acef3f28187cbcc72d5e6e673dced1519d4",
   "notes": "Во время просмотра кнопка «Назад» сначала прячет панель управления, и фильм продолжает идти; выход к карточке — вторым нажатием.",
