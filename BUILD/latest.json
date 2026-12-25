@@ -2,7 +2,7 @@
   "versionCode": 230,
   "versionName": "0.4.7",
   "commit": "36d8469",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/hdrezka-rebuild/main/BUILD/hdrezka-ng-0.4.7.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/hdrezka-rebuild/657b6bfce95d61946e0ee63d9b0522e06b70e472/BUILD/hdrezka-ng-0.4.7.apk",
   "sizeBytes": 3667372,
   "sha256": "5ad11ffebae4d8dd07365966a47cded371193e1853463f69d05c9cfeba9dc80c",
   "notes": "На странице фильма рядом с озвучкой теперь указано качество, которое действительно доступно вашему аккаунту. Раньше там могло стоять «1080p Ultra», хотя оно только для Premium и в плеере не предлагалось. В плеере в списке качества теперь видны и варианты для Премиум — 4K, 2K и 1080p Ultra — с золотой короной. С обычным аккаунтом они не включаются, а с Премиум корона исчезает и их можно выбрать. Если фильм есть в 4K, это видно сразу на его странице: рядом с качеством стоит «4K» с короной.",
