@@ -2,7 +2,7 @@
   "versionCode": 248,
   "versionName": "0.4.10",
   "commit": "a3a540e",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/hdrezka-rebuild/main/BUILD/hdrezka-ng-0.4.10.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/hdrezka-rebuild/99905ab8f30b0acc8483f82503f76c4950fced05/BUILD/hdrezka-ng-0.4.10.apk",
   "sizeBytes": 3684080,
   "sha256": "bcccb4cc2c60d405262b4444057bed90567e665beb7a012f95f44745f146d9c4",
   "notes": "Отладочный журнал теперь записывает нажатия стрелок, OK и «Назад» и то, куда перешёл курсор. Если что-то «застряло», по отчёту это будет видно. Пароль и набор на экранной клавиатуре в журнал не попадают. Из отчётов теперь всегда убирается подпись в ссылке на фильм: раньше на некоторых адресах она оставалась.",
