@@ -2,7 +2,7 @@
   "versionCode": 244,
   "versionName": "0.4.9",
   "commit": "8d1d2e4",
-  "apkUrl": "https://raw.githubusercontent.com/davidturchak/hdrezka-rebuild/main/BUILD/hdrezka-ng-0.4.9.apk",
+  "apkUrl": "https://raw.githubusercontent.com/davidturchak/hdrezka-rebuild/e122e28a80f15f268ecfdca47a03f18c4234b797/BUILD/hdrezka-ng-0.4.9.apk",
   "sizeBytes": 3683852,
   "sha256": "a1b16799eaad1fcf3b7f69da741becb7d8c2ec206f44802ff9471add2d3f8b72",
   "notes": "На телевизоре при сохранении фильтра курсор сразу стоит на «Сохранить», а название уже подставлено. Чтобы его изменить, нажмите OK на поле. «Назад» закрывает клавиатуру и возвращает на «Сохранить».",
